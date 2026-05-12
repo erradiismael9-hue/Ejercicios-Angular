@@ -1,0 +1,50 @@
+// Fondo de la página y textos generales
+ion-content {
+  --background: var(--fondo-negro);
+  color: var(--color-plata);
+}
+
+// Títulos y etiquetas principales
+h2, h1, p, ion-label {
+  color: var(--color-plata) !important;
+}
+
+// Tarjeta de resumen (Dark con borde sutil)
+ion-card {
+  --background: #1e1e1e;
+  --color: var(--color-plata);
+  margin-bottom: 20px;
+}
+
+// La lista de tareas (Sin bordes blancos)
+ion-list {
+  background: transparent !important;
+  padding: 0;
+  margin-top: 10px;
+  
+  ion-list-header {
+    --color: var(--ion-color-primary);
+    background: transparent;
+    font-weight: bold;
+  }
+}
+
+// Los items de la lista
+ion-item {
+  --background: transparent;
+  --color: var(--color-plata);
+  --border-style: none; // Quita las líneas blancas
+  --inner-padding-end: 0;
+}
+
+// Números de la estadística en azul
+.stat-number {
+  color: var(--ion-color-primary) !important;
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+// La barra de progreso (el fondo)
+ion-progress-bar {
+  --background: #333;
+}
